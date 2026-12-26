@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avto katalog</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 24px auto; padding: 0 16px; }
+  #cars { display: flex; flex-wrap: wrap; gap: 12px; }
+  .card { border: 1px solid #ccc; border-radius: 10px; padding: 14px; width: 200px; }
+  .card button { margin-right: 6px; }
+  #msg { color: #b00; min-height: 1.4em; }
+</style>
+</head>
+<body>
+  <h1>Avto katalog</h1>
+  <form id="login">
+    <input id="email" type="email" placeholder="Email" aria-label="Email" required>
+    <input id="password" type="password" placeholder="Parol" aria-label="Parol" required>
+    <button>Kirish</button>
+  </form>
+  <p id="msg" role="alert"></p>
+  <div id="cars"></div>
+  <script src="app.js"></script>
+</body>
+</html>
